@@ -1,0 +1,40 @@
+﻿VIALUM — LICENÇA DE SOFTWARE PROPRIETÁRIO
+Copyright (C) 2026 Yarlley Lucas. Todos os direitos reservados.
+
+1. TITULARIDADE
+O Vialum, incluindo código-fonte, código-objeto, executáveis, instalador, documentação, nome, logotipo e demais materiais (o "Software"), é de propriedade exclusiva de Yarlley Lucas (o "Titular") e é protegido pela Lei nº 9.609/1998 (Lei do Software), pela Lei nº 9.610/1998 (Lei de Direitos Autorais) e pelos tratados internacionais aplicáveis. O Software é licenciado, não vendido.
+
+2. CÓDIGO-FONTE
+Nenhuma licença é concedida sobre o código-fonte. Sem autorização prévia e por escrito do Titular, é proibido usar, copiar, modificar, adaptar, traduzir, compilar, publicar, distribuir, sublicenciar, vender ou criar obras derivadas do código-fonte, no todo ou em parte.
+
+3. LICENÇA DE USO DO EXECUTÁVEL
+O Titular concede a você uma licença pessoal, gratuita, não exclusiva, intransferível e revogável para instalar e usar as versões oficiais do Vialum, distribuídas pelo próprio Titular, em computadores que você possui ou controla.
+
+4. RESTRIÇÕES
+Você não pode:
+a) copiar, redistribuir, revender, alugar, emprestar ou disponibilizar o Software ou seus instaladores a terceiros, inclusive em sites de download ou espelhos, sem autorização por escrito;
+b) modificar o Software ou distribuir versões modificadas, reempacotadas ou com instalador diferente do oficial;
+c) fazer engenharia reversa, descompilar ou desmontar o Software, exceto na medida em que a lei aplicável permita expressamente, apesar desta restrição;
+d) remover ou alterar avisos de direitos autorais, de marca ou desta licença;
+e) usar o nome ou o logotipo Vialum sem autorização.
+
+5. COMPONENTES DE TERCEIROS
+O Software inclui componentes de terceiros listados em THIRD-PARTY-NOTICES.md, que permanecem sob suas próprias licenças. Os avisos dessas licenças são mantidos e nada nesta licença restringe os direitos que elas concedem sobre esses componentes. Programas instalados pela aba "Programas essenciais" não fazem parte do Software e seguem as licenças de seus fabricantes.
+
+6. AUSÊNCIA DE GARANTIA
+O Software é fornecido "no estado em que se encontra", sem garantias de qualquer tipo, expressas ou implícitas, incluindo adequação a um fim específico. Toda alteração feita pelo Software é exibida antes de ser aplicada e pode ser revisada pelo usuário; o uso é de responsabilidade do usuário.
+
+7. LIMITAÇÃO DE RESPONSABILIDADE
+Na máxima extensão permitida pela lei, o Titular não responde por danos indiretos, lucros cessantes, perda de dados ou interrupção de uso decorrentes do uso ou da impossibilidade de uso do Software.
+
+8. RESCISÃO
+Esta licença termina automaticamente se você descumprir qualquer de seus termos. Ao término, você deve parar de usar o Software e apagar todas as cópias.
+
+9. LEI APLICÁVEL
+Esta licença é regida pelas leis da República Federativa do Brasil.
+
+Pedidos de autorização: pelo canal de contato indicado no repositório oficial de downloads do Vialum.
+
+----------------------------------------------------------------------
+English summary (the Portuguese text above prevails):
+Copyright (C) 2026 Yarlley Lucas. All rights reserved. Vialum is proprietary software. No rights are granted to the source code. You may install and use official Vialum releases on computers you own or control. You may not copy, redistribute, modify, reverse engineer (except where the law expressly allows it) or resell the software. Third-party components keep their own licenses (see THIRD-PARTY-NOTICES.md). Provided "as is", without warranty.

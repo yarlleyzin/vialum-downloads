@@ -1,0 +1,41 @@
+name: 🐞 Relatar problema
+description: Algo não funcionou como esperado
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Obrigado por ajudar a melhorar o Vialum! Revise o texto e remova dados pessoais antes de enviar.
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu
+      description: O que você fez, o que esperava e o que ocorreu.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão do Vialum
+      placeholder: "0.1.0 (Configurações › Atualizações)"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows (edição e build)
+      placeholder: "Windows 11 Home 24H2, build 26100"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relatório (opcional)
+      description: Histórico › Exportar relatório (TXT).
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacidade
+      options:
+        - label: Não incluí dados pessoais, nomes de usuário ou caminhos privados.
+          required: true
