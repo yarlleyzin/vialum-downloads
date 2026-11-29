@@ -1,22 +1,35 @@
 # Changelog
 
-## 0.1.0 — prévia (2026-11-29)
+**English** · [Português](#português)
 
-Primeira versão pública.
+## 0.2.0 — unreleased (awaiting approval)
 
-### Destaques
-- **Simulação antes de aplicar**: lê o estado real do PC e mostra cada alteração (atual → novo), riscos e fontes oficiais.
-- **35 otimizações documentadas** em desempenho, gaming, rede, armazenamento, privacidade, interface e IA, todas reversíveis.
-- **Histórico com desfazer exato** por item ou sessão, diário com hash encadeado e detecção de alterações externas.
-- **Ponto de restauração** verificado antes de aplicar.
-- **Rede**: teste de latência, jitter, perda e DNS; ajustes oficiais para o upload não saturar.
-- **Armazenamento**: Sensor de Armazenamento, hibernação, armazenamento reservado e CompactOS.
-- **Limpeza** com prévia e manutenção do sistema marcada como permanente.
-- **Programas essenciais** via winget oficial, incluindo todos os Visual C++ 2005–2022.
-- **Inicialização, Aplicativos, Medições e Sistema** (somente leitura para segurança).
-- **Atualizações** dentro do app com verificação de SHA-256.
-- Interface Liquid Glass com tema claro/escuro, Mica no Windows 11 e português/inglês.
+### Added
+- **Full English and Brazilian Portuguese** interface, detected from the Windows display language on first run (English for other languages) and switchable live in Settings.
+- **Storage** optimizations: Storage Sense, hibernation, reserved storage and CompactOS — all reversible.
+- **Network:** limit background update downloads (documented Delivery Optimization policy).
+- **System maintenance** in Cleanup: component store cleanup (without `/ResetBase`) and Delivery Optimization cache, analyzed first and labelled Permanent.
+- **Installer** (Start menu shortcut, optional desktop shortcut, clean uninstall that asks before deleting your history).
+- **In-app updates:** checks this repository's latest release at most once a day (can be turned off), downloads the installer and verifies its SHA-256 before running it.
 
-### Observações
-- Prévia: os fluxos de aplicar e desfazer foram testados com sistema simulado; recomenda-se criar o ponto de restauração oferecido pelo app.
-- Executável sem assinatura digital: o SmartScreen pode avisar. Confira o SHA-256.
+### Changed
+- Window buttons (minimize, maximize, close) are drawn by the app when Windows transparency effects are off.
+- Optimization details can be opened with the keyboard and screen readers.
+
+## 0.1.0 — preview (2026-11-29)
+
+- First public version: preview before applying, 35 documented and reversible optimizations, history with exact undo, verified restore point, network diagnostics, storage and cleanup tools, essential programs through winget.
+
+---
+
+## Português
+
+### 0.2.0 — não lançada (aguardando aprovação)
+- **Interface completa em português do Brasil e inglês**, detectada pelo idioma do Windows na primeira execução e trocável na hora em Configurações.
+- Otimizações de **armazenamento** (Sensor de Armazenamento, hibernação, armazenamento reservado, CompactOS) e de **rede** (limite para downloads de atualizações em segundo plano), todas reversíveis.
+- **Manutenção do sistema** na Limpeza, com análise prévia e selo Permanente.
+- **Instalador** com desinstalação limpa e **atualizações no app** com conferência de SHA-256.
+- Botões da janela desenhados pelo app quando a transparência do Windows está desligada; detalhes das otimizações acessíveis por teclado e leitor de tela.
+
+### 0.1.0 — prévia (29/11/2026)
+- Primeira versão pública: simulação antes de aplicar, 35 otimizações documentadas e reversíveis, histórico com desfazer exato, ponto de restauração verificado, diagnóstico de rede, armazenamento e limpeza, programas essenciais via winget.

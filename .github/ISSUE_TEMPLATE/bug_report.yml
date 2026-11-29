@@ -1,41 +1,41 @@
-name: 🐞 Relatar problema
-description: Algo não funcionou como esperado
+name: 🐞 Bug report / Relatar problema
+description: Something didn't work as expected / Algo não funcionou como esperado
 labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: Obrigado por ajudar a melhorar o Vialum! Revise o texto e remova dados pessoais antes de enviar.
+      value: Thanks for helping improve Vialum! Please remove personal data before submitting. · Obrigado por ajudar! Remova dados pessoais antes de enviar.
   - type: textarea
     id: what
     attributes:
-      label: O que aconteceu
-      description: O que você fez, o que esperava e o que ocorreu.
+      label: What happened? / O que aconteceu?
+      description: What you did, what you expected and what happened.
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: Versão do Vialum
-      placeholder: "0.1.0 (Configurações › Atualizações)"
+      label: Vialum version / Versão do Vialum
+      placeholder: "0.2.0 (Settings › Updates)"
     validations:
       required: true
   - type: input
     id: windows
     attributes:
-      label: Windows (edição e build)
+      label: Windows edition and build / Edição e build do Windows
       placeholder: "Windows 11 Home 24H2, build 26100"
     validations:
       required: true
   - type: textarea
     id: log
     attributes:
-      label: Relatório (opcional)
-      description: Histórico › Exportar relatório (TXT).
+      label: Report (optional) / Relatório (opcional)
+      description: History › Export report (TXT).
       render: text
   - type: checkboxes
     id: privacy
     attributes:
-      label: Privacidade
+      label: Privacy / Privacidade
       options:
-        - label: Não incluí dados pessoais, nomes de usuário ou caminhos privados.
+        - label: I removed personal data (user names, private paths, IP addresses). / Removi dados pessoais.
           required: true

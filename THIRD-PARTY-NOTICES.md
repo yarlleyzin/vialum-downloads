@@ -1,4 +1,10 @@
-# Avisos de terceiros
+# Third-party notices / Avisos de terceiros
+
+Vialum is proprietary software (Copyright (C) 2026 Yarlley Lucas, all rights reserved). The third-party components below, included in the executable, keep their own licenses; their notices are reproduced here. All are MIT-licensed.
+
+---
+
+## Português
 
 O Vialum é software proprietário: Copyright (C) 2026 Yarlley Lucas. Todos os direitos reservados (veja [LICENSE](LICENSE)).
 Os componentes de terceiros abaixo, incluídos no executável, continuam sob suas próprias licenças, cujos avisos são reproduzidos aqui.

@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 🔒 Vulnerabilidade de segurança
-    url: https://docs.github.com/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability
-    about: Reporte em privado pela aba Security, nunca em issue pública.
+  - name: 🔒 Security vulnerability / Vulnerabilidade
+    url: https://github.com/yarlleyzin/vialum-downloads/security/advisories/new
+    about: Report privately, never in a public issue. / Reporte em privado, nunca em issue pública.
+  - name: 🌐 Website / Site
+    url: https://yarlleyzin.github.io/vialum-downloads/
+    about: Downloads, features and FAQ. / Downloads, recursos e dúvidas.

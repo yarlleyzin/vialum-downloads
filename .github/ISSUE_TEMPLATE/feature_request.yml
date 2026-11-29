@@ -1,16 +1,16 @@
-name: 💡 Sugerir melhoria
-description: Ideia de recurso ou otimização
+name: 💡 Feature request / Sugerir melhoria
+description: An idea for a feature or optimization / Ideia de recurso ou otimização
 labels: [enhancement]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: Sua ideia
-      description: O que você gostaria que o Vialum fizesse e por quê.
+      label: Your idea / Sua ideia
+      description: What you'd like Vialum to do and why.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Evidência (para otimizações)
-      description: Documentação oficial ou medições reproduzíveis. Popularidade não é evidência; ajustes que reduzem a segurança não são aceitos.
+      label: Evidence (for optimizations) / Evidência
+      description: Official documentation or reproducible measurements. Popularity isn't evidence; tweaks that weaken security are not accepted.
