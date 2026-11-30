@@ -2,7 +2,15 @@
 
 **English** · [Português](#português)
 
-## 0.2.0 — unreleased (awaiting approval)
+## 0.3.0
+
+### Added
+- **Power plans:** use the High performance plan, or create and use Ultimate Performance (advanced). Both are reversible — undo returns to your exact previous plan and removes the copy Vialum created. Not offered on laptops or Modern Standby PCs.
+
+### Fixed
+- "Show incompatible" and the Settings switches now respond to screen readers and automation too.
+
+## 0.2.0 — 2026-11-29
 
 ### Added
 - **Full English and Brazilian Portuguese** interface, detected from the Windows display language on first run (English for other languages) and switchable live in Settings.
@@ -24,7 +32,11 @@
 
 ## Português
 
-### 0.2.0 — não lançada (aguardando aprovação)
+### 0.3.0
+- **Planos de energia:** usar o Alto desempenho, ou criar e usar o Desempenho Máximo (avançado), ambos com desfazer exato para o plano anterior. Não oferecidos em notebooks nem em PCs com Modern Standby.
+- "Mostrar incompatíveis" e os interruptores de Configurações agora respondem também a leitores de tela.
+
+### 0.2.0 — 29/11/2026
 - **Interface completa em português do Brasil e inglês**, detectada pelo idioma do Windows na primeira execução e trocável na hora em Configurações.
 - Otimizações de **armazenamento** (Sensor de Armazenamento, hibernação, armazenamento reservado, CompactOS) e de **rede** (limite para downloads de atualizações em segundo plano), todas reversíveis.
 - **Manutenção do sistema** na Limpeza, com análise prévia e selo Permanente.

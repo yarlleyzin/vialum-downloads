@@ -44,9 +44,10 @@ No "+50% FPS" promises, no registry "cleaners", and Windows security stays on.
 
 | Area | What you get |
 |---|---|
-| **Optimizations** | 35 documented tweaks across performance, gaming, network, storage, privacy, interface and AI, each with risk, evidence, compatibility, admin and restart requirements. Profiles pre-select items for review — they never apply anything. |
+| **Optimizations** | 37 documented tweaks across performance, gaming, network, storage, privacy, interface and AI, each with risk, evidence, compatibility, admin and restart requirements. Profiles pre-select items for review — they never apply anything. |
 | **Preview** | A full simulation of what would change on your PC, read from the live system. Nothing is written. |
 | **Gaming** | Game Mode, hardware-accelerated GPU scheduling, optimizations for windowed games, background recording, pointer precision. No FPS claims. |
+| **Power plans** | High performance or Ultimate Performance on desktops, with exact undo to your previous plan. Not offered on laptops or Modern Standby PCs, where Windows supports only Balanced. |
 | **Network** | Latency, jitter and packet loss to your router and the internet; your DNS response time compared with Cloudflare, Google and Quad9; documented policies that keep update traffic from saturating your upload. |
 | **Storage & cleanup** | Storage Sense, hibernation, reserved storage and CompactOS (all reversible); cleanup with a size preview; system maintenance clearly labelled **Permanent**. |
 | **Essential programs** | Brave, Steam, 7-Zip, WinRAR, qBittorrent, Discord, VLC, Radmin VPN, every Visual C++ 2005–2022 runtime, DirectX and .NET — through the official winget source with hash verification. |

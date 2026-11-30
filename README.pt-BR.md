@@ -44,9 +44,10 @@ Sem promessas de "+50% de FPS", sem "limpadores de registro" e com a segurança 
 
 | Área | O que você tem |
 |---|---|
-| **Otimizações** | 35 ajustes documentados em desempenho, jogos, rede, armazenamento, privacidade, interface e IA, cada um com risco, evidência, compatibilidade, necessidade de administrador e de reinício. Perfis marcam itens para revisão — nunca aplicam nada. |
+| **Otimizações** | 37 ajustes documentados em desempenho, jogos, rede, armazenamento, privacidade, interface e IA, cada um com risco, evidência, compatibilidade, necessidade de administrador e de reinício. Perfis marcam itens para revisão — nunca aplicam nada. |
 | **Simulação** | Mostra tudo o que mudaria no seu PC, lendo o sistema em tempo real. Nada é gravado. |
 | **Jogos** | Modo de Jogo, agendamento de GPU acelerado por hardware, otimizações para jogos em janela, gravação em segundo plano, precisão do ponteiro. Sem promessas de FPS. |
+| **Planos de energia** | Alto desempenho ou Desempenho Máximo em desktops, com desfazer exato para o plano anterior. Não oferecido em notebooks nem em PCs com Modern Standby, onde o Windows só suporta o Equilibrado. |
 | **Rede** | Latência, oscilação (jitter) e perda até o roteador e a internet; tempo de resposta do seu DNS comparado com Cloudflare, Google e Quad9; políticas documentadas para as atualizações não saturarem o upload. |
 | **Armazenamento e limpeza** | Sensor de Armazenamento, hibernação, armazenamento reservado e CompactOS (todos reversíveis); limpeza com prévia de tamanho; manutenção do sistema marcada como **Permanente**. |
 | **Programas essenciais** | Brave, Steam, 7-Zip, WinRAR, qBittorrent, Discord, VLC, Radmin VPN, todos os Visual C++ 2005–2022, DirectX e .NET — pela fonte oficial do winget, com verificação de hash. |
