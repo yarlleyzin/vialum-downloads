@@ -2,6 +2,11 @@
 
 **English** · [Português](#português)
 
+## 0.3.1
+
+### Fixed
+- The **Apps** page showed no apps ("Object reference not set to an instance of an object") since 0.2.0. Fixed, with a regression test.
+
 ## 0.3.0
 
 ### Added
@@ -31,6 +36,9 @@
 ---
 
 ## Português
+
+### 0.3.1
+- A página **Aplicativos** não listava nenhum app desde a 0.2.0 (erro "Object reference not set to an instance of an object"). Corrigido, com teste de regressão.
 
 ### 0.3.0
 - **Planos de energia:** usar o Alto desempenho, ou criar e usar o Desempenho Máximo (avançado), ambos com desfazer exato para o plano anterior. Não oferecidos em notebooks nem em PCs com Modern Standby.
