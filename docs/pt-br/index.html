@@ -28,8 +28,8 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://api.github.com" crossorigin>
 <link rel="preload" as="image" href="../assets/img/pt-optimizations-1550.webp" imagesrcset="../assets/img/pt-optimizations-960.webp 960w, ../assets/img/pt-optimizations-1550.webp 1550w" imagesizes="(max-width: 1100px) 100vw, 1100px">
-<link rel="stylesheet" href="../assets/style.css?v=202611301201">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vialum","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"0.3.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/yarlleyzin/vialum-downloads/releases","author":{"@type":"Person","name":"Yarlley Lucas"},"description":"Otimize o Windows 11 e 10 sem perder o controle. O Vialum mostra cada alteração antes, cria ponto de restauração, guarda os valores originais e desfaz tudo. Gratuito, sem telemetria.","image":"https://yarlleyzin.github.io/vialum-downloads/assets/img/og-pt-BR.png","inLanguage":"pt-BR"}</script>
+<link rel="stylesheet" href="../assets/style.css?v=202611301215">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Vialum","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"0.3.2","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/yarlleyzin/vialum-downloads/releases","author":{"@type":"Person","name":"Yarlley Lucas"},"description":"Otimize o Windows 11 e 10 sem perder o controle. O Vialum mostra cada alteração antes, cria ponto de restauração, guarda os valores originais e desfaz tudo. Gratuito, sem telemetria.","image":"https://yarlleyzin.github.io/vialum-downloads/assets/img/og-pt-BR.png","inLanguage":"pt-BR"}</script>
 <script>document.documentElement.classList.remove("no-js");window.VIALUM_I18N={preview:"Prévia",platform:"Windows 10/11 · 64 bits",allReleases:"Ver todas as versões",viewRelease:"Ver versão"};</script>
 </head>
 <body>
@@ -161,10 +161,10 @@
       <div class="reveal d3"><dt>Preço</dt><dd>Gratuito · sem telemetria</dd></div>
     </dl>
     <div class="dl">
-      <a class="opt reveal" href="https://github.com/yarlleyzin/vialum-downloads/releases" data-dl-setup><span class="ico"><svg width="22" height="22"><use href="#i-installer"/></svg></span><span><b>Instalador</b><span>Atalho no menu Iniciar, desinstalação limpa, atualizações no app.</span><small data-setup-name>Vialum-Setup-0.3.1.exe</small></span></a>
+      <a class="opt reveal" href="https://github.com/yarlleyzin/vialum-downloads/releases" data-dl-setup><span class="ico"><svg width="22" height="22"><use href="#i-installer"/></svg></span><span><b>Instalador</b><span>Atalho no menu Iniciar, desinstalação limpa, atualizações no app.</span><small data-setup-name>Vialum-Setup-0.3.2.exe</small></span></a>
       <a class="opt reveal d1" href="https://github.com/yarlleyzin/vialum-downloads/releases" data-dl-portable><span class="ico"><svg width="22" height="22"><use href="#i-file"/></svg></span><span><b>Portátil</b><span>Um único .exe. Nada é instalado.</span><small data-portable-name>Vialum.exe</small></span></a>
     </div>
-    <div class="verify reveal"><span style="color:var(--text-3)"># Confira o download (PowerShell):</span><br>Get-FileHash .\Vialum-Setup-<span data-version>0.3.1</span>.exe -Algorithm SHA256<br><span style="color:var(--text-3)"># → <a href="https://github.com/yarlleyzin/vialum-downloads/releases" data-dl-sums style="color:var(--spirit-lime)">SHA256SUMS.txt</a></span></div>
+    <div class="verify reveal"><span style="color:var(--text-3)"># Confira o download (PowerShell):</span><br>Get-FileHash .\Vialum-Setup-<span data-version>0.3.2</span>.exe -Algorithm SHA256<br><span style="color:var(--text-3)"># → <a href="https://github.com/yarlleyzin/vialum-downloads/releases" data-dl-sums style="color:var(--spirit-lime)">SHA256SUMS.txt</a></span></div>
   </section>
 
   <section id="faq" class="section wrap">
@@ -173,7 +173,7 @@
     <div class="faq">
       <details class="reveal"><summary>O Vialum vai aumentar meu FPS?</summary><div class="a">Depende do jogo e do PC, e o Vialum não promete números. Ele aplica ajustes com efeito documentado, como o Modo de Jogo e as otimizações para jogos em janela, e permite medir antes e depois.</div></details>
       <details class="reveal"><summary>Posso desfazer tudo?</summary><div class="a">Sim. Cada otimização guarda o valor original antes de mudar e pode ser desfeita no Histórico, por item ou por sessão. As poucas ações que não podem ser desfeitas (como limpar o repositório de componentes) ficam em outra área, marcadas como Permanente, e pedem confirmação.</div></details>
-      <details class="reveal"><summary>Por que o Windows mostra um aviso do SmartScreen?</summary><div class="a">O executável ainda não tem assinatura digital (o certificado é pago). O SmartScreen avisa sobre qualquer programa novo sem assinatura. Confira o SHA-256 publicado na versão e escolha Mais informações → Executar assim mesmo.</div></details>
+      <details class="reveal"><summary>Por que o Windows mostra um aviso do SmartScreen?</summary><div class="a">O executável ainda não tem assinatura digital (o certificado é pago). O SmartScreen avisa sobre qualquer programa novo sem assinatura. Confira o SHA-256 publicado na versão e escolha Mais informações → Executar assim mesmo. O SHA-256 confirma a integridade (o arquivo não foi alterado); ele não substitui a assinatura digital, que comprova quem publicou.</div></details>
       <details class="reveal"><summary>O Vialum desativa o Microsoft Defender?</summary><div class="a">Não, nunca. A página Sistema mostra o estado do Defender (somente leitura) e pode abrir a Segurança do Windows, se você quiser mudar algo por conta própria.</div></details>
       <details class="reveal"><summary>É seguro com jogos que usam anti-cheat?</summary><div class="a">O Vialum não mexe em drivers, serviços de anti-cheat, VBS/HVCI nem na integridade de código — as áreas de que os anti-cheats dependem.</div></details>
       <details class="reveal"><summary>Ele coleta dados?</summary><div class="a">Sem telemetria. Configurações, perfis, medições e o diário de alterações ficam no seu PC. Ele só acessa a internet para a lista de programas essenciais, o teste de rede que você inicia e a verificação diária de atualizações (que pode ser desligada).</div></details>
@@ -223,6 +223,6 @@
     <div class="legal"><span>Copyright © 2026 Yarlley Lucas. Todos os direitos reservados.</span><span>Feito no Brasil, com o Claude (Anthropic) como codesenvolvedor.</span></div>
   </div>
 </footer>
-<script src="../assets/app.js?v=202611301201" defer></script>
+<script src="../assets/app.js?v=202611301215" defer></script>
 </body>
 </html>

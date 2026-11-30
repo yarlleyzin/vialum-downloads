@@ -108,7 +108,7 @@ Every optimization is a documented Windows setting or policy (or an official Win
 
 1. Download **`Vialum-Setup-X.Y.Z.exe`** from the [latest release](https://github.com/yarlleyzin/vialum-downloads/releases/latest). Prefer not to install? Use the portable **`Vialum.exe`** from the same page.
 2. Verify the download (see below).
-3. Run the installer. Vialum isn't code-signed yet, so Windows SmartScreen may warn: choose **More info → Run anyway** only if the hash matches.
+3. Run the installer. Vialum isn't code-signed yet, so Windows SmartScreen may warn: choose **More info → Run anyway** only if the hash matches. The SHA-256 confirms the file is exactly the one published here (integrity); it does not prove who built it — that is what a code-signing certificate does, and Vialum doesn't have one yet.
 
 **Updating:** Vialum checks for new versions (at most once a day, can be turned off in Settings) and can download and verify the new installer for you. Installing over an existing version keeps your settings and history.
 **Uninstalling:** Windows Settings › Apps. The uninstaller asks before deleting your data, because the change journal is needed to undo optimizations.
@@ -149,7 +149,7 @@ No. Vialum is free, proprietary software. This repository distributes the offici
 - **Preview software.** Apply and undo are covered by automated tests against a simulated system; validation on virtual machines (Windows 11 23H2/24H2/25H2 and Windows 10 22H2) is still in progress. Keep the restore point Vialum offers.
 - **Not code-signed.** SmartScreen may warn. Always verify the SHA-256.
 - **No universal gains.** Some tweaks are preferences rather than speed-ups; each one explains its expected benefit and side effects.
-- **Memory use** at startup is higher than the target and is being reduced.
+- **Portable size:** the portable `Vialum.exe` is ~150 MB because it isn't internally compressed — this keeps memory use about 40% lower. The installer is ~46 MB.
 
 ## Report a bug
 

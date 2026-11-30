@@ -108,7 +108,7 @@ Toda otimização é uma configuração ou política documentada do Windows (ou 
 
 1. Baixe o **`Vialum-Setup-X.Y.Z.exe`** na [versão mais recente](https://github.com/yarlleyzin/vialum-downloads/releases/latest). Prefere não instalar? Use o **`Vialum.exe`** portátil da mesma página.
 2. Confira o download (veja abaixo).
-3. Execute o instalador. O Vialum ainda não tem assinatura digital, então o SmartScreen do Windows pode avisar: escolha **Mais informações → Executar assim mesmo** só se o hash conferir.
+3. Execute o instalador. O Vialum ainda não tem assinatura digital, então o SmartScreen do Windows pode avisar: escolha **Mais informações → Executar assim mesmo** só se o hash conferir. O SHA-256 confirma que o arquivo é exatamente o publicado aqui (integridade); ele não prova quem o gerou — isso é papel de um certificado de assinatura de código, que o Vialum ainda não tem.
 
 **Atualizar:** o Vialum verifica novas versões (no máximo uma vez por dia; dá para desligar em Configurações) e pode baixar e conferir o novo instalador para você. Instalar por cima mantém configurações e histórico.
 **Desinstalar:** Configurações do Windows › Aplicativos. O desinstalador pergunta antes de apagar seus dados, porque o diário de alterações é necessário para desfazer otimizações.
@@ -149,7 +149,7 @@ Não. O Vialum é software proprietário e gratuito. Este repositório distribui
 - **Software em prévia.** Aplicar e desfazer são cobertos por testes automatizados com um sistema simulado; a validação em máquinas virtuais (Windows 11 23H2/24H2/25H2 e Windows 10 22H2) ainda está em andamento. Mantenha o ponto de restauração que o Vialum oferece.
 - **Sem assinatura digital.** O SmartScreen pode avisar. Sempre confira o SHA-256.
 - **Sem ganhos universais.** Alguns ajustes são preferências, não aceleração; cada um explica o benefício esperado e os efeitos colaterais.
-- **Uso de memória** ao abrir está acima da meta e está sendo reduzido.
+- **Tamanho do portátil:** o `Vialum.exe` portátil tem ~150 MB porque não é comprimido internamente — isso mantém o uso de memória cerca de 40% menor. O instalador tem ~46 MB.
 
 ## Relatar um problema
 

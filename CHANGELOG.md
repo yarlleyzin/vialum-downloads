@@ -2,6 +2,12 @@
 
 **English** · [Português](#português)
 
+## 0.3.2
+
+### Changed
+- About **40% less memory** at startup (241 → 145 MB on our test laptop) and ~10% faster launch; smaller installer (60 → 46 MB). The portable exe is larger (151 MB).
+- Updater: the downloaded installer is locked and its SHA-256 re-checked right before it runs.
+
 ## 0.3.1
 
 ### Fixed
@@ -36,6 +42,10 @@
 ---
 
 ## Português
+
+### 0.3.2
+- Cerca de **40% menos memória** ao abrir (241 → 145 MB no notebook de teste) e abertura ~10% mais rápida; instalador menor (60 → 46 MB). O exe portátil ficou maior (151 MB).
+- Atualizador: o instalador baixado é travado e o SHA-256 é conferido de novo logo antes de executar.
 
 ### 0.3.1
 - A página **Aplicativos** não listava nenhum app desde a 0.2.0 (erro "Object reference not set to an instance of an object"). Corrigido, com teste de regressão.
