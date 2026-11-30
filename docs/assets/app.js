@@ -88,7 +88,11 @@
   async function releases() {
     try {
       const c = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
-      if (c && Date.now() - c.t < CACHE_TTL) return c.data;
+      // Never serve a cache older than the release this page was built for.
+      const baked = (document.documentElement.dataset.latest || "").split(".").map(Number);
+      const cached = ((c && c.data && c.data[0] && c.data[0].tag) || "").replace(/^v/, "").split(".").map(Number);
+      const stale = baked.some((n, i) => (cached[i] || 0) < n && baked.slice(0, i).every((m, k) => m === (cached[k] || 0)));
+      if (c && !stale && Date.now() - c.t < CACHE_TTL) return c.data;
     } catch { /* ignore corrupt cache */ }
     const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 6000);
     try {

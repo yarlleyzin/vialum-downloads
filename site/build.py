@@ -79,6 +79,8 @@ def render(lang, t, tpl):
     lc = "en" if lang == "en" else "pt"
     vals = dict(t, base=base, site=SITE, build=BUILD, version=VERSION, lc=lc, is_en=str(lang == "en").lower(), is_pt=str(lang != "en").lower(),
                 alt_hreflang="pt-BR" if lang == "en" else "en")
+    rel = f"https://github.com/yarlleyzin/vialum-downloads/releases/download/v{VERSION}/"
+    vals.update(dl_setup=f"{rel}Vialum-Setup-{VERSION}.exe", dl_portable=f"{rel}Vialum.exe", dl_sums=f"{rel}SHA256SUMS.txt")
     vals["video_section"] = video_section(t, lc, base)
     html = re.sub(r"\{\{(\w+)\}\}", lambda m: str(vals[m.group(1)]), tpl)
     html = html.replace('href="" ', 'href="./" ').replace('href=""', 'href="./"')
@@ -86,6 +88,29 @@ def render(lang, t, tpl):
     dest.write_text(html, encoding="utf-8")
     left = re.findall(r"\{\{\w+\}\}", html)
     assert not left, left
+
+def readmes():
+    """Rewrites the 'latest version' blocks of both READMEs so they always name the current release."""
+    root = HERE.parent
+    rel = f"https://github.com/yarlleyzin/vialum-downloads/releases/download/v{VERSION}/"
+    page = f"https://github.com/yarlleyzin/vialum-downloads/releases/tag/v{VERSION}"
+    top = {
+        "README.md": f'<p align="center"><b>Latest version: <a href="{page}">v{VERSION}</a></b><br>\n'
+                     f'<a href="{rel}Vialum-Setup-{VERSION}.exe">⬇ Installer (Vialum-Setup-{VERSION}.exe)</a> · '
+                     f'<a href="{rel}Vialum.exe">⬇ Portable (Vialum.exe)</a> · <a href="{rel}SHA256SUMS.txt">SHA256SUMS.txt</a></p>',
+        "README.pt-BR.md": f'<p align="center"><b>Versão mais recente: <a href="{page}">v{VERSION}</a></b><br>\n'
+                           f'<a href="{rel}Vialum-Setup-{VERSION}.exe">⬇ Instalador (Vialum-Setup-{VERSION}.exe)</a> · '
+                           f'<a href="{rel}Vialum.exe">⬇ Portátil (Vialum.exe)</a> · <a href="{rel}SHA256SUMS.txt">SHA256SUMS.txt</a></p>',
+    }
+    inst = {
+        "README.md": f"Current release: **v{VERSION}** — [installer]({rel}Vialum-Setup-{VERSION}.exe) · [portable]({rel}Vialum.exe) · [SHA256SUMS.txt]({rel}SHA256SUMS.txt)",
+        "README.pt-BR.md": f"Versão atual: **v{VERSION}** — [instalador]({rel}Vialum-Setup-{VERSION}.exe) · [portátil]({rel}Vialum.exe) · [SHA256SUMS.txt]({rel}SHA256SUMS.txt)",
+    }
+    for f in top:
+        p = root / f; s = p.read_text(encoding="utf-8")
+        s = re.sub(r"<!-- latest:start -->.*?<!-- latest:end -->", lambda m: f"<!-- latest:start -->\n{top[f]}\n<!-- latest:end -->", s, flags=re.S)
+        s = re.sub(r"<!-- latest-install:start -->.*?<!-- latest-install:end -->", lambda m: f"<!-- latest-install:start -->\n{inst[f]}\n<!-- latest-install:end -->", s, flags=re.S)
+        p.write_text(s, encoding="utf-8")
 
 def main():
     OUT.mkdir(exist_ok=True)
@@ -98,6 +123,7 @@ def main():
     strings = json.loads((HERE / "strings.json").read_text(encoding="utf-8"))
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     for lang in ("en", "pt"): render(lang, strings[lang], tpl)
+    readmes()
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
     today = datetime.date.today().isoformat()

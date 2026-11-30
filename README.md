@@ -23,6 +23,12 @@
   &nbsp;·&nbsp; <a href="#faq">FAQ</a>
 </p>
 
+
+<!-- latest:start -->
+<p align="center"><b>Latest version: <a href="https://github.com/yarlleyzin/vialum-downloads/releases/tag/v0.3.2">v0.3.2</a></b><br>
+<a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum-Setup-0.3.2.exe">⬇ Installer (Vialum-Setup-0.3.2.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum.exe">⬇ Portable (Vialum.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+<!-- latest:end -->
+
 ---
 
 **Vialum** is a Windows 11 and 10 optimizer built on one rule: **nothing changes until you've seen it.** Every tweak shows what it changes, why, the evidence behind it, the risks and how to undo it. The original value is saved before anything is written, and undo restores exactly what was there.
@@ -105,6 +111,10 @@ Every optimization is a documented Windows setting or policy (or an official Win
 | Price | Free |
 
 ## Installation
+
+<!-- latest-install:start -->
+Current release: **v0.3.2** — [installer](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum-Setup-0.3.2.exe) · [portable](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum.exe) · [SHA256SUMS.txt](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/SHA256SUMS.txt)
+<!-- latest-install:end -->
 
 1. Download **`Vialum-Setup-X.Y.Z.exe`** from the [latest release](https://github.com/yarlleyzin/vialum-downloads/releases/latest). Prefer not to install? Use the portable **`Vialum.exe`** from the same page.
 2. Verify the download (see below).
