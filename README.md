@@ -29,7 +29,7 @@
 
 No "+50% FPS" promises, no registry "cleaners", and Windows security stays on.
 
-<p align="center"><img src="assets/demo-en.gif" alt="Selecting optimizations, previewing the changes, choosing a restore point and the history" width="88%"></p>
+<p align="center"><a href="https://yarlleyzin.github.io/vialum-downloads/#video-title">▶ Watch the 55-second video</a></p> alt="Selecting optimizations, previewing the changes, choosing a restore point and the history" width="88%"></p>
 
 ## Why Vialum
 
@@ -51,7 +51,7 @@ No "+50% FPS" promises, no registry "cleaners", and Windows security stays on.
 | **Storage & cleanup** | Storage Sense, hibernation, reserved storage and CompactOS (all reversible); cleanup with a size preview; system maintenance clearly labelled **Permanent**. |
 | **Essential programs** | Brave, Steam, 7-Zip, WinRAR, qBittorrent, Discord, VLC, Radmin VPN, every Visual C++ 2005–2022 runtime, DirectX and .NET — through the official winget source with hash verification. |
 | **Startup & apps** | Enable or disable startup programs the same way Task Manager does; remove Store apps selectively while Store, Xbox/Game Pass and security components stay protected. |
-| **Measurements** | Idle CPU and memory before/after with noise analysis: proven improvement, within the margin, inconclusive or regression. |
+| **Benchmarks** | Idle CPU and memory before/after with noise analysis: proven improvement, within the margin, inconclusive or regression. |
 | **History** | Tamper-evident journal, undo by item or session, detection of changes made by other programs, exportable report. |
 | **System** | Secure Boot, TPM, VBS/HVCI, BitLocker, UAC and Microsoft Defender status — read-only. |
 | **Languages & updates** | Full English and Brazilian Portuguese, detected from Windows and switchable live. Built-in update check with SHA-256 verification. |

@@ -29,7 +29,7 @@ O **Vialum** é um otimizador para Windows 11 e 10 construído sobre uma regra: 
 
 Sem promessas de "+50% de FPS", sem "limpadores de registro" e com a segurança do Windows ligada.
 
-<p align="center"><img src="assets/demo-pt.gif" alt="Seleção de otimizações, simulação das alterações, escolha do ponto de restauração e histórico" width="88%"></p>
+<p align="center"><a href="https://yarlleyzin.github.io/vialum-downloads/pt-br/#video-title">▶ Assista ao vídeo de 55 segundos</a></p> alt="Seleção de otimizações, simulação das alterações, escolha do ponto de restauração e histórico" width="88%"></p>
 
 ## Por que o Vialum
 
