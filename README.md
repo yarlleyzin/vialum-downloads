@@ -25,8 +25,8 @@
 
 
 <!-- latest:start -->
-<p align="center"><b>Latest version: <a href="https://github.com/yarlleyzin/vialum-downloads/releases/tag/v0.3.2">v0.3.2</a></b><br>
-<a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum-Setup-0.3.2.exe">⬇ Installer (Vialum-Setup-0.3.2.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum.exe">⬇ Portable (Vialum.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+<p align="center"><b>Latest version: <a href="https://github.com/yarlleyzin/vialum-downloads/releases/tag/v0.3.3">v0.3.3</a></b><br>
+<a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/Vialum-Setup-0.3.3.exe">⬇ Installer (Vialum-Setup-0.3.3.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/Vialum.exe">⬇ Portable (Vialum.exe)</a> · <a href="https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
 <!-- latest:end -->
 
 ---
@@ -113,7 +113,7 @@ Every optimization is a documented Windows setting or policy (or an official Win
 ## Installation
 
 <!-- latest-install:start -->
-Current release: **v0.3.2** — [installer](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum-Setup-0.3.2.exe) · [portable](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/Vialum.exe) · [SHA256SUMS.txt](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.2/SHA256SUMS.txt)
+Current release: **v0.3.3** — [installer](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/Vialum-Setup-0.3.3.exe) · [portable](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/Vialum.exe) · [SHA256SUMS.txt](https://github.com/yarlleyzin/vialum-downloads/releases/download/v0.3.3/SHA256SUMS.txt)
 <!-- latest-install:end -->
 
 1. Download **`Vialum-Setup-X.Y.Z.exe`** from the [latest release](https://github.com/yarlleyzin/vialum-downloads/releases/latest). Prefer not to install? Use the portable **`Vialum.exe`** from the same page.

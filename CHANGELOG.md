@@ -2,6 +2,12 @@
 
 **English** · [Português](#português)
 
+## 0.3.3
+
+### Fixed
+- **Temp file cleanup** was slow and left files behind: files are now handled in batches, with progress and a result counted from what actually left the disk.
+- New option to **delete permanently** instead of using the Recycle Bin (which keeps using disk space until emptied).
+
 ## 0.3.2
 
 ### Changed
@@ -42,6 +48,10 @@
 ---
 
 ## Português
+
+### 0.3.3
+- **Limpeza de temporários** era lenta e deixava arquivos para trás: agora trabalha em lotes, mostra o progresso e conta o resultado pelo que realmente saiu do disco.
+- Nova opção para **excluir permanentemente** em vez de mandar para a Lixeira (que continua ocupando espaço até ser esvaziada).
 
 ### 0.3.2
 - Cerca de **40% menos memória** ao abrir (241 → 145 MB no notebook de teste) e abertura ~10% mais rápida; instalador menor (60 → 46 MB). O exe portátil ficou maior (151 MB).
