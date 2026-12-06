@@ -2,6 +2,13 @@
 
 **English** · [Português](#português)
 
+## 0.4.0
+
+### Added
+- New **Storage** page: identifies NVMe/SATA SSDs and HDDs (health; temperature and wear with administrator rights), shows TRIM, scheduled optimization and disk power settings (read-only), and includes a live disk monitor with the processes reading and writing the most.
+- **Steam download diagnosis**: names a disk, CPU or network bottleneck using fixed thresholds; a full write cache or thermal throttling is reported only when the data shows it.
+- **Safe ReTrim** (never defragments) and a bounded **disk measurement** with before/after comparison. New reversible items: keep TRIM enabled and keep weekly drive optimization.
+
 ## 0.3.3
 
 ### Fixed
@@ -48,6 +55,11 @@
 ---
 
 ## Português
+
+### 0.4.0
+- Nova página **Armazenamento**: identifica SSDs NVMe/SATA e HDDs (saúde; temperatura e desgaste com administrador), mostra TRIM, otimização agendada e energia do disco (só leitura), e tem monitor de disco ao vivo com os processos que mais leem e gravam.
+- **Diagnóstico de downloads da Steam**: aponta gargalo de disco, CPU ou rede por limiares fixos; cache de gravação cheio e limitação térmica só quando os dados mostram.
+- **ReTrim seguro** (nunca desfragmenta) e **medição de disco** limitada com comparação antes/depois. Novos itens reversíveis: manter o TRIM ativado e a otimização semanal de unidades.
 
 ### 0.3.3
 - **Limpeza de temporários** era lenta e deixava arquivos para trás: agora trabalha em lotes, mostra o progresso e conta o resultado pelo que realmente saiu do disco.
