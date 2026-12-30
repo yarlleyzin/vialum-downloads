@@ -35,7 +35,7 @@
 
 No "+50% FPS" promises, no registry "cleaners", and Windows security stays on.
 
-<p align="center"><a href="https://yarlleyzin.github.io/vialum-downloads/#video-title">▶ Watch the 55-second video</a></p> alt="Selecting optimizations, previewing the changes, choosing a restore point and the history" width="88%"></p>
+<p align="center"><a href="https://yarlleyzin.github.io/vialum-downloads/#video-title">▶ Watch the 55-second video</a></p>
 
 ## Why Vialum
 
